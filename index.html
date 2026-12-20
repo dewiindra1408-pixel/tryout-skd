@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TryOut SKD CPNS 2026 · Paket HOTS Tingkat Lanjut</title>
+<meta name="description" content="Simulasi CAT SKD CPNS 2026: 110 soal TWK, TIU, TKP dengan timer 100 menit, skor otomatis, riwayat nilai, dan pembahasan lengkap.">
+<meta name="theme-color" content="#F3F5FA">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  /* terapkan tema tersimpan sebelum halaman digambar agar tidak berkedip */
+  try { var t = localStorage.getItem('skd2026.theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+</head>
+<body data-view="home">
+<a class="skip" href="#app">Lewati ke konten utama</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#/" aria-label="TryOut SKD 2026, ke beranda">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><rect x="6" y="6" width="9" height="9" rx="2" fill="#5B80FF"/><rect x="17" y="6" width="9" height="9" rx="2" fill="#9C77F0"/><rect x="6" y="17" width="9" height="9" rx="2" fill="#F06BB4"/><rect x="17" y="17" width="9" height="9" rx="2" fill="none" stroke="var(--bg)" stroke-width="2"/></svg>
+      <span>TryOut SKD 2026</span>
+    </a>
+    <nav class="nav" aria-label="Menu utama">
+      <a href="#/" data-nav="home">Beranda</a>
+      <a href="#/riwayat" data-nav="riwayat">Riwayat</a>
+      <a href="#/pembahasan" data-nav="pembahasan">Pembahasan</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Ganti tema terang atau gelap" title="Ganti tema">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
+
+<div id="app" tabindex="-1"></div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Latihan mandiri, bukan soal resmi BKN. Bentuk soal mengacu pada karakteristik SKD 2024; komposisi dan materi mengacu pada kisi-kisi SKD 2026 (KepmenPANRB Nomor 674 Tahun 2026).</p>
+    <p>Riwayat nilai disimpan di browser perangkat ini saja. Gunakan fitur ekspor di halaman Riwayat untuk membuat cadangan.</p>
+  </div>
+</footer>
+
+<div id="modalRoot"></div>
+<div id="toastRoot" role="status" aria-live="polite"></div>
+<noscript><div class="wrap page"><h1>JavaScript diperlukan</h1><p>Website ini membutuhkan JavaScript yang aktif untuk menjalankan simulasi CAT.</p></div></noscript>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
